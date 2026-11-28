@@ -1,10 +1,10 @@
 {
-  "version": "1.0.6.10",
+  "version": "1.0.7.10",
   "mandatory": false,
-  "url": "https://github.com/AMartinezTech/MotorStoreErp-Update/releases/download/v1.0.6.10/IRM_1.0.6.10.zip",
-  "checksum": "413D49F232D85A051AAEDC954896E08848620FCE009722306FF73FD691044D41",
+  "url": "https://github.com/AMartinezTech/MotorStoreErp-Update/releases/download/v1.0.7.10/IRM_1.0.7.10.zip",
+  "checksum": "2ED2292B7D19EF46A821DE3B49D693E71C667000837D656D46A99AC80BB4C26D",
   "releaseDate": "2026-11-28",
   "notes": [
-    "1-Se agregó el maestro de cliente con contactos y garantes. 2-Se modificó el escaneo en conciliación de inventario. Ahora solo se permite escaner Qr, No se admite la digitación de chasis"
+    "Validaciones de Telefono, Documento de Identidad, Correo y codigo anterior"
   ]
 }
