@@ -1,10 +1,10 @@
 {
-  "version": "1.0.7.10",
+  "version": "1.0.8.10",
   "mandatory": false,
-  "url": "https://github.com/AMartinezTech/MotorStoreErp-Update/releases/download/v1.0.7.10/IRM_1.0.7.10.zip",
-  "checksum": "2ED2292B7D19EF46A821DE3B49D693E71C667000837D656D46A99AC80BB4C26D",
-  "releaseDate": "2026-11-28",
+  "url": "https://github.com/AMartinezTech/MotorStoreErp-Update/releases/download/v1.0.8.10/IRM_1.0.8.10.zip",
+  "checksum": "BA1B55D59998A4A3424645CD64123C57E7801A5BBBFD988D957B9B44347E7178",
+  "releaseDate": "2026-12-05",
   "notes": [
-    "Validaciones de Telefono, Documento de Identidad, Correo y codigo anterior"
+    "Minimal fix on scan screen of the inventory module"
   ]
 }
